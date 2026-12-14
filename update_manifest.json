@@ -1,8 +1,8 @@
 {
-  "latest_version": "2.4.2",
-  "min_required_version": "2.4.2",
+  "latest_version": "2.4.3",
+  "min_required_version": "2.4.3",
   "force_update": true,
-  "release_notes": "v2.4.2: Tự động hoãn popup cập nhật khi đang tải/xử lý video (chờ tải xong 100% mới hiện bảng cập nhật, không làm gián đoạn hay lỗi file) + vượt lỗi chống bot YouTube 4K/1080p không cần Cookie.",
-  "download_url": "PremiereGrab_Patch_v2.4.2.zip",
-  "patch_zip_sha256": "e90f364eaecf12a6c3a6f6d8a2ddb7a3a782931622988b42026a37e3f10ac5d7"
+  "release_notes": "v2.4.3: Sửa triệt để lỗi 'ffmpeg is not installed' khi Cắt đoạn video trên máy dùng FFmpeg portable, mở khóa nhận diện & phân tải song song 2 card NVIDIA cùng hãng (ví dụ 2x RTX 2080 Ti -> 4 luồng phần cứng cùng lúc), và tăng tốc bộ cài lần đầu.",
+  "download_url": "PremiereGrab_Patch_v2.4.3.zip",
+  "patch_zip_sha256": "22c36eccf206b4a3aa6428a90a67b914763d88d9bb1dd197500b591137f404ea"
 }
