@@ -1,8 +1,8 @@
 {
-  "latest_version": "2.3.6",
-  "min_required_version": "2.3.6",
+  "latest_version": "2.4.0",
+  "min_required_version": "2.4.0",
   "force_update": true,
-  "release_notes": "Phiên bản v2.3.6: Tách riêng cơ chế Icon xanh & Ghim Taskbar chuẩn Microsoft cho Windows 10 (giữ nguyên chuẩn Win 11), đồng thời nâng cấp kiểm tra cập nhật tức thì qua GitHub API ETag (không bị trễ 5 phút).",
-  "download_url": "PremiereGrab_Patch_v2.3.6.zip",
-  "patch_zip_sha256": "1ad24ded5d927374b42cbfc645e68d0037091eff77ba45f84f1254558daaf405"
+  "release_notes": "v2.4.0: Tăng tốc mở app gấp 4-6 lần (bỏ chờ TCP 1.8s, nạp ngầm yt-dlp), thêm động cơ tải đa luồng kiểu IDM (10-16 kết nối/file ép tối đa đường truyền từng máy), đo tốc độ mạng 4 luồng chuẩn xác, và ấn lại icon trên Taskbar để thu gọn/mở lại mượt mà.",
+  "download_url": "PremiereGrab_Patch_v2.4.0.zip",
+  "patch_zip_sha256": "d0b241d5dd8c8506c49b613777762a447b366713430e766ca98bd88c3d588f25"
 }
