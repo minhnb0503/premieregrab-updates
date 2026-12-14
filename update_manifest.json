@@ -1,8 +1,8 @@
 {
-  "latest_version": "2.3.5",
-  "min_required_version": "2.3.5",
+  "latest_version": "2.3.6",
+  "min_required_version": "2.3.6",
   "force_update": true,
-  "release_notes": "Phiên bản v2.3.5: Đăng ký Shortcut Start Menu chuẩn AppUserModelID (0% Admin) giúp tách riêng biểu tượng xanh PremiereGrab khỏi Microsoft Edge và bật ghim Taskbar (Pin to taskbar) chuẩn trên Windows 10 & Windows 11.",
-  "download_url": "PremiereGrab_Patch_v2.3.5.zip",
-  "patch_zip_sha256": "108df2b7734ad0430b5709d49cda5d6ec5d1fa212ca134950594cf4b01680c59"
+  "release_notes": "Phiên bản v2.3.6: Tách riêng cơ chế Icon xanh & Ghim Taskbar chuẩn Microsoft cho Windows 10 (giữ nguyên chuẩn Win 11), đồng thời nâng cấp kiểm tra cập nhật tức thì qua GitHub API ETag (không bị trễ 5 phút).",
+  "download_url": "PremiereGrab_Patch_v2.3.6.zip",
+  "patch_zip_sha256": "1ad24ded5d927374b42cbfc645e68d0037091eff77ba45f84f1254558daaf405"
 }
