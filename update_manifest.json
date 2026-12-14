@@ -1,0 +1,8 @@
+{
+  "latest_version": "2.3.0",
+  "min_required_version": "2.3.0",
+  "force_update": true,
+  "release_notes": "Phiên bản v2.3.0: Giao diện mới dễ dán link, tối ưu 0 MB VRAM cho Premiere Pro, hướng dẫn PDF 2 trang.",
+  "download_url": "PremiereGrab_Patch_v2.3.0.zip",
+  "patch_zip_sha256": "78048cdf825b04dbc3929aefe0f7c15b93d13326a96a73668a4377dad67fb28b"
+}
