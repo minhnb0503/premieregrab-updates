@@ -1,8 +1,8 @@
 {
-  "latest_version": "2.3.4",
-  "min_required_version": "2.3.4",
+  "latest_version": "2.3.5",
+  "min_required_version": "2.3.5",
   "force_update": true,
-  "release_notes": "Phiên bản v2.3.4: Sửa lỗi HTTP 500 khi tải Facebook Reels (tắt chunking + 2 tầng dự phòng), căn thanh menu 1 dòng gọn trên laptop, bổ sung khóa bảo mật chống CSRF/LAN và báo lỗi tự động qua cầu nối bảo mật về Telegram.",
-  "download_url": "PremiereGrab_Patch_v2.3.4.zip",
-  "patch_zip_sha256": "9ca5cdfb772ae6987c0332dc5b1fe9b0c00396f121db3eb2f53e24e539ae8d0b"
+  "release_notes": "Phiên bản v2.3.5: Đăng ký Shortcut Start Menu chuẩn AppUserModelID (0% Admin) giúp tách riêng biểu tượng xanh PremiereGrab khỏi Microsoft Edge và bật ghim Taskbar (Pin to taskbar) chuẩn trên Windows 10 & Windows 11.",
+  "download_url": "PremiereGrab_Patch_v2.3.5.zip",
+  "patch_zip_sha256": "108df2b7734ad0430b5709d49cda5d6ec5d1fa212ca134950594cf4b01680c59"
 }
