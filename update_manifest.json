@@ -1,8 +1,8 @@
 {
-  "latest_version": "2.4.4",
-  "min_required_version": "2.4.4",
+  "latest_version": "2.5.0",
+  "min_required_version": "2.5.0",
   "force_update": true,
-  "release_notes": "v2.4.4: Thêm chế độ Dual-NVIDIA Split Encode tự động — tự đo toàn bộ cấu hình GPU/CPU/RAM/Mạng; khi chuyển 1 video dài (>=90s) trên máy 2 card NVIDIA (như 2x RTX 2080 Ti) tự chia đôi chạy song song cả 2 card rồi ghép thành đúng 1 file MP4 chuẩn Premiere (0 lỗi nối, không lệch tiếng); khi tải nhiều video tự phân tải đồng thời trên tất cả GPU có trong máy.",
-  "download_url": "PremiereGrab_Patch_v2.4.4.zip",
-  "patch_zip_sha256": "8eee48fb0628a29b7d023cd2037ced73f6cbadac118f59480358d7ce652230e9"
+  "release_notes": "v2.5.0 (Tổng rà soát đa máy): Tự động xử lý triệt để lỗi Windows 11 Smart App Control (WinError 4551) chặn FFmpeg/FFprobe (đổi sang FFmpeg 7.1.1 ổn định 88MB, tự quét WinGet/ShutterEncoder/Shotcut, tự sửa 1-click, giữ nguyên file MP4 TikTok/FB không bao giờ báo lỗi vứt file), nâng cấp cập nhật qua curl gốc Windows vượt proxy/SSL công ty, và thêm mirror Châu Á cho cài Giọng AI / cập nhật yt-dlp.",
+  "download_url": "PremiereGrab_Patch_v2.5.0.zip",
+  "patch_zip_sha256": "b8f84b821589e7a1f1e8bcdc24600f3f1038beda846dd4f383269827558895d8"
 }
