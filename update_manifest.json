@@ -1,8 +1,8 @@
 {
-  "latest_version": "2.3.2",
-  "min_required_version": "2.3.2",
+  "latest_version": "2.3.3",
+  "min_required_version": "2.3.3",
   "force_update": true,
-  "release_notes": "Phiên bản v2.3.2: Luôn tải đúng giọng gốc (không còn bị YouTube tự lồng tiếng Anh), tải thẳng YouTube Shorts/link lẻ không hiện bảng chọn thừa, hỗ trợ GPU card NVIDIA Quadro/GTX đời cũ (qua Windows MediaFoundation), sửa lỗi mất icon Taskbar Windows 10.",
-  "download_url": "PremiereGrab_Patch_v2.3.2.zip",
-  "patch_zip_sha256": "5d0b39fdf32869db1e3329b793ac3f41085c528cd30b4765d940d024edf21eae"
+  "release_notes": "Phiên bản v2.3.3: Tự động bật khung khóa bắt cập nhật ngay trên màn hình đang mở (không cần mở Cài đặt), kiểm tra bản mới mỗi 60 giây & ngay khi bấm quay lại cửa sổ app.",
+  "download_url": "PremiereGrab_Patch_v2.3.3.zip",
+  "patch_zip_sha256": "e87534e853ad40d17b559f4c717cbdc0c472ba1440fe926d330cdcbb980fb378"
 }
