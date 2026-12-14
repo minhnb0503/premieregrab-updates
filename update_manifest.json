@@ -1,8 +1,8 @@
 {
-  "latest_version": "2.3.3",
-  "min_required_version": "2.3.3",
+  "latest_version": "2.3.4",
+  "min_required_version": "2.3.4",
   "force_update": true,
-  "release_notes": "Phiên bản v2.3.3: Tự động bật khung khóa bắt cập nhật ngay trên màn hình đang mở (không cần mở Cài đặt), kiểm tra bản mới mỗi 60 giây & ngay khi bấm quay lại cửa sổ app.",
-  "download_url": "PremiereGrab_Patch_v2.3.3.zip",
-  "patch_zip_sha256": "e87534e853ad40d17b559f4c717cbdc0c472ba1440fe926d330cdcbb980fb378"
+  "release_notes": "Phiên bản v2.3.4: Sửa lỗi HTTP 500 khi tải Facebook Reels (tắt chunking + 2 tầng dự phòng), căn thanh menu 1 dòng gọn trên laptop, bổ sung khóa bảo mật chống CSRF/LAN và báo lỗi tự động qua cầu nối bảo mật về Telegram.",
+  "download_url": "PremiereGrab_Patch_v2.3.4.zip",
+  "patch_zip_sha256": "9ca5cdfb772ae6987c0332dc5b1fe9b0c00396f121db3eb2f53e24e539ae8d0b"
 }
