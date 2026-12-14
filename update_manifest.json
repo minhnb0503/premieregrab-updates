@@ -1,8 +1,8 @@
 {
-  "latest_version": "2.4.0",
-  "min_required_version": "2.4.0",
+  "latest_version": "2.4.2",
+  "min_required_version": "2.4.2",
   "force_update": true,
-  "release_notes": "v2.4.0: Tăng tốc mở app gấp 4-6 lần (bỏ chờ TCP 1.8s, nạp ngầm yt-dlp), thêm động cơ tải đa luồng kiểu IDM (10-16 kết nối/file ép tối đa đường truyền từng máy), đo tốc độ mạng 4 luồng chuẩn xác, và ấn lại icon trên Taskbar để thu gọn/mở lại mượt mà.",
-  "download_url": "PremiereGrab_Patch_v2.4.0.zip",
-  "patch_zip_sha256": "d0b241d5dd8c8506c49b613777762a447b366713430e766ca98bd88c3d588f25"
+  "release_notes": "v2.4.2: Tự động hoãn popup cập nhật khi đang tải/xử lý video (chờ tải xong 100% mới hiện bảng cập nhật, không làm gián đoạn hay lỗi file) + vượt lỗi chống bot YouTube 4K/1080p không cần Cookie.",
+  "download_url": "PremiereGrab_Patch_v2.4.2.zip",
+  "patch_zip_sha256": "e90f364eaecf12a6c3a6f6d8a2ddb7a3a782931622988b42026a37e3f10ac5d7"
 }
