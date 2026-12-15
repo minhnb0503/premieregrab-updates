@@ -1,26 +1,31 @@
 {
-  "latest_version": "2.6.2",
-  "min_required_version": "2.6.2",
+  "latest_version": "2.6.4",
+  "min_required_version": "2.6.4",
   "force_update": true,
-  "release_notes": "• Sửa triệt để lỗi hiển thị tên thư mục & tên file Google Drive (Folder_/DriveFile_) — hiện đúng 100% tên tiếng Việt và đuôi file gốc; • Tăng tốc tự động cập nhật lên ~2–3 giây (tải gói vá 0.6s qua IPv4, hết treo chờ lâu); • Tắt cache 12 tiếng để cập nhật xong ăn ngay giao diện mới không cần Ctrl+F5.",
+  "release_notes": "• Quét thư mục Google Drive nhanh gấp 3.4 lần (song song 6 luồng, hiện vòng xoay ngay trên nút Tải ngay); • Gom toàn bộ file cùng thư mục vào 1 thẻ gọn đẹp trong Hàng đợi (có nút Thu gọn / Mở rộng + tiến độ tổng); • Hỗ trợ Thu gọn / Mở rộng từng thư mục con ngay trong bảng chọn Google Drive & hiện đúng ổ đĩa >1 TB.",
   "changelog_items": [
     {
-      "tag": "fix",
-      "title": "Sửa triệt để lỗi hiển thị tên thư mục & tên file Google Drive (Folder_ / DriveFile_)",
-      "detail": "Đọc đúng 100% tên thư mục con tiếng Việt có dấu (VD: 1_NLĐ/Buôn Kuop, 2_SCL, 3_NMĐ) và đúng tên tệp gốc (VD: C0216.MP4, KichBan.pdf) kèm nhãn loại tệp chính xác."
-    },
-    {
       "tag": "perf",
-      "title": "Tăng tốc tự động cập nhật gấp 10 lần (tải bản vá chỉ ~0.6 giây)",
-      "detail": "Ưu tiên curl IPv4 gốc của Windows/macOS để không bị treo timeout IPv6 trên mạng Việt Nam, bỏ gọi lại manifest thừa và rút ngắn thời gian khởi động lại app xuống ~2–3 giây."
+      "title": "Quét thư mục Google Drive nhanh gấp 3.4 lần (10.6 giây → ~3.1 giây cho 99 tệp / 15 thư mục)",
+      "detail": "Tự động quét song song 6 thư mục con cùng lúc + hiện vòng xoay 'Đang quét...' ngay trên nút Tải ngay khi bạn vừa bấm."
+    },
+    {
+      "tag": "new",
+      "title": "Gom gọn thư mục tải trong Hàng đợi — có nút Thu gọn / Mở rộng siêu gọn đẹp",
+      "detail": "Cả 99 tệp trong 1 folder Drive giờ gom vào đúng 1 thẻ thư mục duy nhất (thanh tiến độ tổng + tổng tốc độ + chỉ hiện 2 tệp đang tải). Bấm 'Mở rộng' bất cứ lúc nào để xem chi tiết."
+    },
+    {
+      "tag": "new",
+      "title": "Thu gọn / Mở rộng từng thư mục con ngay trong bảng chọn Google Drive",
+      "detail": "Tự thu gọn khi có nhiều thư mục con để bạn nhìn trọn toàn bộ cây thư mục trên 1 màn hình và tick chọn nhanh từng folder."
     },
     {
       "tag": "fix",
-      "title": "Tắt cache giao diện 12 tiếng của trình duyệt sau khi cập nhật",
-      "detail": "Mọi máy sau khi tự cập nhật sẽ nhận ngay 100% giao diện & tính năng mới mà không cần bấm Ctrl + F5."
+      "title": "Hiển thị chính xác dung lượng trống ổ đĩa lớn trên 1 TB (VD: Còn 1.4 TB)",
+      "detail": "Sửa lỗi ẩn thanh dung lượng trống trên các ổ lưu video dựng phim dung lượng 2 TB – 4 TB."
     }
   ],
-  "patch_size_kb": 280,
-  "download_url": "PremiereGrab_Patch_v2.6.2.zip",
-  "patch_zip_sha256": "2161e9a85053133145bc233ee0e7086de1542acbcb0460545de7fbf7d33ec1b8"
+  "patch_size_kb": 284,
+  "download_url": "PremiereGrab_Patch_v2.6.4.zip",
+  "patch_zip_sha256": "feb4c7ef71095fa7b9c3410d7cd725547b894e2b7a50db857d32ded09a18a36f"
 }
