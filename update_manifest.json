@@ -1,8 +1,36 @@
 {
-  "latest_version": "2.5.0",
-  "min_required_version": "2.5.0",
+  "latest_version": "2.6.0",
+  "min_required_version": "2.6.0",
   "force_update": true,
-  "release_notes": "v2.5.0 (Tổng rà soát đa máy): Tự động xử lý triệt để lỗi Windows 11 Smart App Control (WinError 4551) chặn FFmpeg/FFprobe (đổi sang FFmpeg 7.1.1 ổn định 88MB, tự quét WinGet/ShutterEncoder/Shotcut, tự sửa 1-click, giữ nguyên file MP4 TikTok/FB không bao giờ báo lỗi vứt file), nâng cấp cập nhật qua curl gốc Windows vượt proxy/SSL công ty, và thêm mirror Châu Á cho cài Giọng AI / cập nhật yt-dlp.",
-  "download_url": "PremiereGrab_Patch_v2.5.0.zip",
-  "patch_zip_sha256": "b8f84b821589e7a1f1e8bcdc24600f3f1038beda846dd4f383269827558895d8"
+  "release_notes": "• Tự nối lại khi rớt mạng (mọi link & tệp, chờ tới 45 phút); • Tải trực tiếp thư mục & mọi tệp Google Drive (Video, PDF, Word, ZIP, PSD, PRPROJ…) không cần chờ Google nén ZIP; • Giảm tải GPU 0% giữ nguyên 100% chất lượng & tương thích mọi đời Premiere Pro + nút Tải gốc; • Giao diện cập nhật mới dễ nhìn & tăng cường bảo mật máy công ty (CSP, chống SSRF/Path Traversal).",
+  "changelog_items": [
+    {
+      "tag": "new",
+      "title": "Tự động nối lại khi mất mạng (mọi link & mọi tệp)",
+      "detail": "Giữ nguyên phần đã tải dở (.pgresume / .part), tự chờ mạng có lại tối đa 45 phút rồi tải tiếp từ đúng mốc cũ — không mất công tải lại từ đầu."
+    },
+    {
+      "tag": "new",
+      "title": "Tải trực tiếp Google Drive (video & thư mục mọi loại tệp)",
+      "detail": "Hỗ trợ Video, PDF, Word, Excel, PSD, PRPROJ, ZIP… và quét cả thư mục con giữ nguyên cấu trúc — không cần chờ Google nén ZIP."
+    },
+    {
+      "tag": "perf",
+      "title": "Giảm tải GPU 0% — giữ 100% chất lượng, chuẩn mọi đời Premiere",
+      "detail": "Video đã chuẩn H.264 8-bit tự ghép nhanh 0% GPU; thêm nút 'Tải gốc' và hiển thị rõ lý do khi cần convert GPU (VP9/AV1/H.265/HDR/VFR)."
+    },
+    {
+      "tag": "perf",
+      "title": "Gói cập nhật siêu gọn & bảng thông báo rõ ràng hơn",
+      "detail": "Giảm gần 70% dung lượng gói vá cập nhật, thêm thanh tiến độ cài 1 chạm và duy trì tốc độ mở app dưới 0.5 giây."
+    },
+    {
+      "tag": "sec",
+      "title": "Tăng cường bảo mật cho máy tính công ty",
+      "detail": "Bổ sung tường bảo vệ CSP chống XSS, chống SSRF/Path Traversal, khóa tên miền Google cho Cookie Drive và ẩn sạch token nhạy cảm."
+    }
+  ],
+  "patch_size_kb": 271,
+  "download_url": "PremiereGrab_Patch_v2.6.0.zip",
+  "patch_zip_sha256": "e4e5bb9283ed82b85c36c36d59cb23c82a9cc052e2f16c6931ae69752e02958b"
 }
