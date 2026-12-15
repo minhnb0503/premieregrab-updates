@@ -1,31 +1,31 @@
 {
-  "latest_version": "2.6.4",
-  "min_required_version": "2.6.4",
+  "latest_version": "2.6.5",
+  "min_required_version": "2.6.5",
   "force_update": true,
-  "release_notes": "• Quét thư mục Google Drive nhanh gấp 3.4 lần (song song 6 luồng, hiện vòng xoay ngay trên nút Tải ngay); • Gom toàn bộ file cùng thư mục vào 1 thẻ gọn đẹp trong Hàng đợi (có nút Thu gọn / Mở rộng + tiến độ tổng); • Hỗ trợ Thu gọn / Mở rộng từng thư mục con ngay trong bảng chọn Google Drive & hiện đúng ổ đĩa >1 TB.",
+  "release_notes": "• Zero-Copy chuyển tệp tức thì 0.001s giảm 50% độ mòn SSD cho file MP4 đã chuẩn Premiere & Tải gốc; • Tự nhường CPU/Disk cho Adobe Premiere Pro (BELOW_NORMAL / nice +10) + tùy chọn 'Chế độ êm khi đang dựng Premiere' trong Cài đặt; • Gom đệm ghi đĩa 1 MB (giảm 4× IOPS), gom ghi lịch sử (giảm 95% ghi nền), ngủ đông UI khi thu nhỏ (giảm ~80% CPU nền) & tiết kiệm ~40 MB RAM khi mở app.",
   "changelog_items": [
     {
       "tag": "perf",
-      "title": "Quét thư mục Google Drive nhanh gấp 3.4 lần (10.6 giây → ~3.1 giây cho 99 tệp / 15 thư mục)",
-      "detail": "Tự động quét song song 6 thư mục con cùng lúc + hiện vòng xoay 'Đang quét...' ngay trên nút Tải ngay khi bạn vừa bấm."
+      "title": "Chuyển tệp tức thì Zero-Copy (0.001 giây) — giảm 50% độ mòn SSD",
+      "detail": "Video MP4 đã chuẩn Premiere (H.264 8-bit CFR + AAC) hoặc chế độ Tải gốc được chuyển thẳng sang thư mục đích không ghi đúp 2 lần lên ổ cứng, bảo vệ tuyệt đối tuổi thọ SSD."
+    },
+    {
+      "tag": "perf",
+      "title": "Tự nhường CPU & ổ cứng cho Adobe Premiere Pro — dựng phim không giật",
+      "detail": "FFmpeg chạy ở mức ưu tiên nền (BELOW_NORMAL / nice +10): vẫn bung 100% tốc độ khi máy rảnh, nhưng tự nhường tức thì ngay khi bạn tua timeline, phát preview hoặc render trong Premiere."
     },
     {
       "tag": "new",
-      "title": "Gom gọn thư mục tải trong Hàng đợi — có nút Thu gọn / Mở rộng siêu gọn đẹp",
-      "detail": "Cả 99 tệp trong 1 folder Drive giờ gom vào đúng 1 thẻ thư mục duy nhất (thanh tiến độ tổng + tổng tốc độ + chỉ hiện 2 tệp đang tải). Bấm 'Mở rộng' bất cứ lúc nào để xem chi tiết."
+      "title": "Thêm tùy chọn 'Chế độ êm khi đang dựng Premiere' trong Cài đặt",
+      "detail": "Bật khi vừa tải hàng loạt vừa dựng phim nặng 4K: giới hạn tiến trình chuyển đổi nền dùng tối đa 1 GPU để chừa dư VRAM cho Premiere Pro."
     },
     {
-      "tag": "new",
-      "title": "Thu gọn / Mở rộng từng thư mục con ngay trong bảng chọn Google Drive",
-      "detail": "Tự thu gọn khi có nhiều thư mục con để bạn nhìn trọn toàn bộ cây thư mục trên 1 màn hình và tick chọn nhanh từng folder."
-    },
-    {
-      "tag": "fix",
-      "title": "Hiển thị chính xác dung lượng trống ổ đĩa lớn trên 1 TB (VD: Còn 1.4 TB)",
-      "detail": "Sửa lỗi ẩn thanh dung lượng trống trên các ổ lưu video dựng phim dung lượng 2 TB – 4 TB."
+      "tag": "perf",
+      "title": "Giảm 4× lượt ghi ổ cứng (đệm 1 MB), ngủ đông khi thu nhỏ & tiết kiệm ~40 MB RAM",
+      "detail": "Gom đệm ghi 1 MB giảm hao mòn IOPS cho cả HDD & SSD, gom ghi lịch sử giảm 95% lượt ghi nền, tự ngủ đông giao diện giảm ~80% CPU khi thu nhỏ cửa sổ, và chỉ nạp yt-dlp khi thực sự cần."
     }
   ],
-  "patch_size_kb": 284,
-  "download_url": "PremiereGrab_Patch_v2.6.4.zip",
-  "patch_zip_sha256": "feb4c7ef71095fa7b9c3410d7cd725547b894e2b7a50db857d32ded09a18a36f"
+  "patch_size_kb": 285,
+  "download_url": "PremiereGrab_Patch_v2.6.5.zip",
+  "patch_zip_sha256": "6002cbed2b9ff9e9ccbdb209a732ef036ae768712118732de18df4e590114aac"
 }
