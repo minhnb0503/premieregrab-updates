@@ -1,36 +1,36 @@
 {
-  "latest_version": "2.6.0",
-  "min_required_version": "2.6.0",
+  "latest_version": "2.6.1",
+  "min_required_version": "2.6.1",
   "force_update": true,
-  "release_notes": "• Tự nối lại khi rớt mạng (mọi link & tệp, chờ tới 45 phút); • Tải trực tiếp thư mục & mọi tệp Google Drive (Video, PDF, Word, ZIP, PSD, PRPROJ…) không cần chờ Google nén ZIP; • Giảm tải GPU 0% giữ nguyên 100% chất lượng & tương thích mọi đời Premiere Pro + nút Tải gốc; • Giao diện cập nhật mới dễ nhìn & tăng cường bảo mật máy công ty (CSP, chống SSRF/Path Traversal).",
+  "release_notes": "• Xử lý triệt để treo máy, nghẽn mạng & khóa ổ C khi tải folder Drive lớn (khóa trần ≤12 kết nối, Drive 2 file/lượt, NTFS Sparse, nhả khóa file <0.5s); • Gom nhóm từng thư mục con Google Drive với nút tick chọn cả folder + nâng trần lên 500 tệp; • Cảnh báo sắp đầy ổ C + thanh Tạm dừng / Hủy tất cả / Dọn ổ tạm 1 chạm; • Phân trang hàng đợi 60fps mượt mà cho 300–500 tệp.",
   "changelog_items": [
     {
-      "tag": "new",
-      "title": "Tự động nối lại khi mất mạng (mọi link & mọi tệp)",
-      "detail": "Giữ nguyên phần đã tải dở (.pgresume / .part), tự chờ mạng có lại tối đa 45 phút rồi tải tiếp từ đúng mốc cũ — không mất công tải lại từ đầu."
+      "tag": "fix",
+      "title": "Xử lý triệt để treo máy, nghẽn mạng & khóa ổ C khi tải folder Google Drive lớn",
+      "detail": "Khóa trần tổng kết nối toàn app (≤12 kết nối êm máy văn phòng), giới hạn Drive tối đa 2 file/lượt, file <25 MB tải 1 luồng mượt mà, bật NTFS Sparse chống Disk 100% và nhả khóa file <0.5 giây khi Hủy/Đóng app."
     },
     {
       "tag": "new",
-      "title": "Tải trực tiếp Google Drive (video & thư mục mọi loại tệp)",
-      "detail": "Hỗ trợ Video, PDF, Word, Excel, PSD, PRPROJ, ZIP… và quét cả thư mục con giữ nguyên cấu trúc — không cần chờ Google nén ZIP."
+      "title": "Gom nhóm thư mục con Google Drive + Nâng trần 500 tệp",
+      "detail": "Bảng quét Drive tự chia cụm từng thư mục con với nút tick chọn cả folder 1 chạm, chọn sẵn 'Chuẩn hóa Premiere' hay 'Chỉ tải tệp gốc (0% GPU)' ngay trong bảng chọn."
+    },
+    {
+      "tag": "new",
+      "title": "Cảnh báo đầy ổ đĩa + Thanh điều khiển Tạm dừng / Hủy tất cả / Dọn ổ tạm 1 chạm",
+      "detail": "Tự dừng nếu ổ C còn <6 GB để bảo vệ Windows, tự dọn rác tạm mỗi lần mở/đóng app và hiển thị dung lượng trống trực tiếp trên thanh lưu."
     },
     {
       "tag": "perf",
-      "title": "Giảm tải GPU 0% — giữ 100% chất lượng, chuẩn mọi đời Premiere",
-      "detail": "Video đã chuẩn H.264 8-bit tự ghép nhanh 0% GPU; thêm nút 'Tải gốc' và hiển thị rõ lý do khi cần convert GPU (VP9/AV1/H.265/HDR/VFR)."
-    },
-    {
-      "tag": "perf",
-      "title": "Gói cập nhật siêu gọn & bảng thông báo rõ ràng hơn",
-      "detail": "Giảm gần 70% dung lượng gói vá cập nhật, thêm thanh tiến độ cài 1 chạm và duy trì tốc độ mở app dưới 0.5 giây."
+      "title": "Giao diện 60fps siêu mượt kể cả khi xếp hàng 300–500 tệp",
+      "detail": "Phân trang thông minh ưu tiên hiển thị tác vụ đang chạy, thêm chế độ mạng 'Êm máy văn phòng' vs 'Tối đa' trong Cài đặt."
     },
     {
       "tag": "sec",
-      "title": "Tăng cường bảo mật cho máy tính công ty",
-      "detail": "Bổ sung tường bảo vệ CSP chống XSS, chống SSRF/Path Traversal, khóa tên miền Google cho Cookie Drive và ẩn sạch token nhạy cảm."
+      "title": "Giữ vững bảo mật cấp máy công ty (CSP · CSRF · Zero-Token)",
+      "detail": "Chặn cross-site trên toàn bộ API điều khiển mới, chống SSRF/Path Traversal, gói vá siêu gọn chỉ ~275 KB."
     }
   ],
-  "patch_size_kb": 271,
-  "download_url": "PremiereGrab_Patch_v2.6.0.zip",
-  "patch_zip_sha256": "e4e5bb9283ed82b85c36c36d59cb23c82a9cc052e2f16c6931ae69752e02958b"
+  "patch_size_kb": 279,
+  "download_url": "PremiereGrab_Patch_v2.6.1.zip",
+  "patch_zip_sha256": "d4bc84321107f745944d7eae0f18cfc05a59febadfe02b34da8d6cffb5c68893"
 }
