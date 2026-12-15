@@ -1,36 +1,26 @@
 {
-  "latest_version": "2.6.1",
-  "min_required_version": "2.6.1",
+  "latest_version": "2.6.2",
+  "min_required_version": "2.6.2",
   "force_update": true,
-  "release_notes": "• Xử lý triệt để treo máy, nghẽn mạng & khóa ổ C khi tải folder Drive lớn (khóa trần ≤12 kết nối, Drive 2 file/lượt, NTFS Sparse, nhả khóa file <0.5s); • Gom nhóm từng thư mục con Google Drive với nút tick chọn cả folder + nâng trần lên 500 tệp; • Cảnh báo sắp đầy ổ C + thanh Tạm dừng / Hủy tất cả / Dọn ổ tạm 1 chạm; • Phân trang hàng đợi 60fps mượt mà cho 300–500 tệp.",
+  "release_notes": "• Sửa triệt để lỗi hiển thị tên thư mục & tên file Google Drive (Folder_/DriveFile_) — hiện đúng 100% tên tiếng Việt và đuôi file gốc; • Tăng tốc tự động cập nhật lên ~2–3 giây (tải gói vá 0.6s qua IPv4, hết treo chờ lâu); • Tắt cache 12 tiếng để cập nhật xong ăn ngay giao diện mới không cần Ctrl+F5.",
   "changelog_items": [
     {
       "tag": "fix",
-      "title": "Xử lý triệt để treo máy, nghẽn mạng & khóa ổ C khi tải folder Google Drive lớn",
-      "detail": "Khóa trần tổng kết nối toàn app (≤12 kết nối êm máy văn phòng), giới hạn Drive tối đa 2 file/lượt, file <25 MB tải 1 luồng mượt mà, bật NTFS Sparse chống Disk 100% và nhả khóa file <0.5 giây khi Hủy/Đóng app."
-    },
-    {
-      "tag": "new",
-      "title": "Gom nhóm thư mục con Google Drive + Nâng trần 500 tệp",
-      "detail": "Bảng quét Drive tự chia cụm từng thư mục con với nút tick chọn cả folder 1 chạm, chọn sẵn 'Chuẩn hóa Premiere' hay 'Chỉ tải tệp gốc (0% GPU)' ngay trong bảng chọn."
-    },
-    {
-      "tag": "new",
-      "title": "Cảnh báo đầy ổ đĩa + Thanh điều khiển Tạm dừng / Hủy tất cả / Dọn ổ tạm 1 chạm",
-      "detail": "Tự dừng nếu ổ C còn <6 GB để bảo vệ Windows, tự dọn rác tạm mỗi lần mở/đóng app và hiển thị dung lượng trống trực tiếp trên thanh lưu."
+      "title": "Sửa triệt để lỗi hiển thị tên thư mục & tên file Google Drive (Folder_ / DriveFile_)",
+      "detail": "Đọc đúng 100% tên thư mục con tiếng Việt có dấu (VD: 1_NLĐ/Buôn Kuop, 2_SCL, 3_NMĐ) và đúng tên tệp gốc (VD: C0216.MP4, KichBan.pdf) kèm nhãn loại tệp chính xác."
     },
     {
       "tag": "perf",
-      "title": "Giao diện 60fps siêu mượt kể cả khi xếp hàng 300–500 tệp",
-      "detail": "Phân trang thông minh ưu tiên hiển thị tác vụ đang chạy, thêm chế độ mạng 'Êm máy văn phòng' vs 'Tối đa' trong Cài đặt."
+      "title": "Tăng tốc tự động cập nhật gấp 10 lần (tải bản vá chỉ ~0.6 giây)",
+      "detail": "Ưu tiên curl IPv4 gốc của Windows/macOS để không bị treo timeout IPv6 trên mạng Việt Nam, bỏ gọi lại manifest thừa và rút ngắn thời gian khởi động lại app xuống ~2–3 giây."
     },
     {
-      "tag": "sec",
-      "title": "Giữ vững bảo mật cấp máy công ty (CSP · CSRF · Zero-Token)",
-      "detail": "Chặn cross-site trên toàn bộ API điều khiển mới, chống SSRF/Path Traversal, gói vá siêu gọn chỉ ~275 KB."
+      "tag": "fix",
+      "title": "Tắt cache giao diện 12 tiếng của trình duyệt sau khi cập nhật",
+      "detail": "Mọi máy sau khi tự cập nhật sẽ nhận ngay 100% giao diện & tính năng mới mà không cần bấm Ctrl + F5."
     }
   ],
-  "patch_size_kb": 279,
-  "download_url": "PremiereGrab_Patch_v2.6.1.zip",
-  "patch_zip_sha256": "d4bc84321107f745944d7eae0f18cfc05a59febadfe02b34da8d6cffb5c68893"
+  "patch_size_kb": 280,
+  "download_url": "PremiereGrab_Patch_v2.6.2.zip",
+  "patch_zip_sha256": "2161e9a85053133145bc233ee0e7086de1542acbcb0460545de7fbf7d33ec1b8"
 }
