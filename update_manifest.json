@@ -1,31 +1,31 @@
 {
-  "latest_version": "2.6.5",
-  "min_required_version": "2.6.5",
+  "latest_version": "2.6.6",
+  "min_required_version": "2.6.6",
   "force_update": true,
-  "release_notes": "• Zero-Copy chuyển tệp tức thì 0.001s giảm 50% độ mòn SSD cho file MP4 đã chuẩn Premiere & Tải gốc; • Tự nhường CPU/Disk cho Adobe Premiere Pro (BELOW_NORMAL / nice +10) + tùy chọn 'Chế độ êm khi đang dựng Premiere' trong Cài đặt; • Gom đệm ghi đĩa 1 MB (giảm 4× IOPS), gom ghi lịch sử (giảm 95% ghi nền), ngủ đông UI khi thu nhỏ (giảm ~80% CPU nền) & tiết kiệm ~40 MB RAM khi mở app.",
+  "release_notes": "• Động cơ tải Turbo Keep-Alive + Ưu tiên IPv4 (tăng tốc tải thực tế 2.5–3.5× trên Google Drive, YouTube & web, giữ 100% chống rò rỉ Cookie); • Chia luồng ĐỘNG thông minh (tải 1 file bung 8–12 luồng, tải nhiều file chia đều trong trần ≤16/≤24 luồng chống nghẽn router) + Google Drive tăng tốc ngay từ file ≥ 8 MB; • Sửa triệt để lỗi FFmpeg 'Can't write packet with unknown timestamp' khi tải gốc YouTube/Shorts & dịch thông báo tiếng Việt rõ ràng cho Reel Facebook riêng tư.",
   "changelog_items": [
     {
       "tag": "perf",
-      "title": "Chuyển tệp tức thì Zero-Copy (0.001 giây) — giảm 50% độ mòn SSD",
-      "detail": "Video MP4 đã chuẩn Premiere (H.264 8-bit CFR + AAC) hoặc chế độ Tải gốc được chuyển thẳng sang thư mục đích không ghi đúp 2 lần lên ổ cứng, bảo vệ tuyệt đối tuổi thọ SSD."
+      "title": "Động cơ tải Turbo Keep-Alive + Ưu tiên IPv4 — tăng tốc tải thực tế gấp 2.5× đến 3.5×",
+      "detail": "Giữ kết nối HTTP/1.1 Keep-Alive & tái sử dụng phiên TLS thay vì đóng mở socket sau mỗi mảnh nhỏ, tự động ưu tiên IPv4 (tránh tuyến IPv6 chậm của nhà mạng VN, vẫn hỗ trợ IPv6 khi cần) và gom khối tải 8–16 MB."
     },
     {
       "tag": "perf",
-      "title": "Tự nhường CPU & ổ cứng cho Adobe Premiere Pro — dựng phim không giật",
-      "detail": "FFmpeg chạy ở mức ưu tiên nền (BELOW_NORMAL / nice +10): vẫn bung 100% tốc độ khi máy rảnh, nhưng tự nhường tức thì ngay khi bạn tua timeline, phát preview hoặc render trong Premiere."
+      "title": "Chia luồng ĐỘNG thông minh — tải 1 file ăn trọn tốc độ mạng, tải nhiều file vẫn êm máy",
+      "detail": "Tải 1 video đơn tự bung 8 luồng (chế độ Êm máy) hoặc 10–12 luồng (chế độ Tối đa); tải nhiều file cùng lúc tự chia đều trong ngưỡng an toàn ≤16 / ≤24 luồng tổng. Google Drive tự tăng tốc đa luồng ngay từ file ≥ 8 MB."
     },
     {
-      "tag": "new",
-      "title": "Thêm tùy chọn 'Chế độ êm khi đang dựng Premiere' trong Cài đặt",
-      "detail": "Bật khi vừa tải hàng loạt vừa dựng phim nặng 4K: giới hạn tiến trình chuyển đổi nền dùng tối đa 1 GPU để chừa dư VRAM cho Premiere Pro."
+      "tag": "fix",
+      "title": "Sửa triệt để lỗi FFmpeg 'Can't write packet with unknown timestamp' khi tải gốc YouTube",
+      "detail": "Đặt cờ phục hồi mốc thời gian (+genpts+igndts+discardcorrupt) đúng trước từng đầu vào, tự ưu tiên ghép MP4 không nén 0% GPU và tự sửa mốc PTS/DTS bằng bộ lọc setts cho các video YouTube/Shorts bị thiếu timestamp."
     },
     {
-      "tag": "perf",
-      "title": "Giảm 4× lượt ghi ổ cứng (đệm 1 MB), ngủ đông khi thu nhỏ & tiết kiệm ~40 MB RAM",
-      "detail": "Gom đệm ghi 1 MB giảm hao mòn IOPS cho cả HDD & SSD, gom ghi lịch sử giảm 95% lượt ghi nền, tự ngủ đông giao diện giảm ~80% CPU khi thu nhỏ cửa sổ, và chỉ nạp yt-dlp khi thực sự cần."
+      "tag": "fix",
+      "title": "Đo chính xác tốc độ cáp quang & hướng dẫn tiếng Việt rõ ràng cho Reel/Video Facebook riêng tư",
+      "detail": "Tách thời gian bắt tay TLS khi đo mạng 4 luồng IPv4 Keep-Alive để nhận đúng tốc độ 100–500 Mbps và hiển thị hướng dẫn nạp Cookie tiếng Việt rõ ràng khi gặp Reel Facebook không công khai."
     }
   ],
-  "patch_size_kb": 285,
-  "download_url": "PremiereGrab_Patch_v2.6.5.zip",
-  "patch_zip_sha256": "6002cbed2b9ff9e9ccbdb209a732ef036ae768712118732de18df4e590114aac"
+  "patch_size_kb": 291,
+  "download_url": "PremiereGrab_Patch_v2.6.6.zip",
+  "patch_zip_sha256": "ea37cdce58e639fa567556a25998b35a8e3682ee121a01b6a6b556de05737866"
 }
