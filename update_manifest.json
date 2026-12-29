@@ -1,21 +1,41 @@
 {
-  "latest_version": "3.1.2",
-  "min_required_version": "3.1.2",
+  "latest_version": "3.1.3",
+  "min_required_version": "3.1.3",
   "force_update": true,
-  "release_notes": "• Bản vá nóng v3.1.2: Sửa lỗi 'Dữ liệu yêu cầu không đúng định dạng JSON hợp lệ' khi bấm Tải ngay hoặc Nhập bảng lịch quay (do mất header Content-Type khi gửi kèm Idempotency-Key), đồng thời sửa luôn lỗi lặp tên file _Premiere_Premiere khi chuyển đổi lại.",
+  "release_notes": "• Kiểm toán & Gia cố Bảo mật Production v3.1.3: Bổ sung module security_guard.py, chặn tải tệp thực thi & seek-bomb 32 MB, thêm khóa mã PIN LAN tùy chọn (HttpOnly/SameSite=Strict), ẩn đường dẫn máy chủ với khách LAN, chặn hạ cấp & bắt buộc HTTPS cho bản vá, lọc SSRF cửa vào + CRLF header FFmpeg, mở rộng Rate Limiter toàn cục và gia cố Docker/Nginx.",
   "changelog_items": [
     {
-      "tag": "fix",
-      "title": "Sửa lỗi 'Dữ liệu yêu cầu không đúng định dạng JSON' khi bấm Tải ngay (v3.1.2)",
-      "detail": "Khắc phục lỗi ghi đè mất header Content-Type trong apiJson() khi gửi kèm mã chống trùng Idempotency-Key ở nút Tải ngay và Nhập bảng lịch quay; phía máy chủ đọc JSON độc lập với header Content-Type."
+      "tag": "sec",
+      "title": "Chặn tải lên tệp thực thi & kiểm soát mảnh 32 MB",
+      "detail": "Áp dụng danh sách định dạng Video/Âm thanh cho phép trên máy chủ và chặn lỗi ghi vượt vị trí mảnh (sparse seek-bomb)."
     },
     {
-      "tag": "fix",
-      "title": "Không còn bị lặp tên file _Premiere_Premiere khi chuyển đổi lại",
-      "detail": "Tự động nhận diện hậu tố _Premiere có sẵn để xuất tên gọn đẹp (815_5208_Premiere.mp3 thay vì 815_5208_Premiere_Premiere.mp3)."
+      "tag": "sec",
+      "title": "Khóa mã PIN chia sẻ mạng LAN tùy chọn",
+      "detail": "Cho phép đặt mã PIN phòng Edit (cookie HttpOnly + SameSite=Strict, chống dò mã 10 lần/phút), tự thu hồi phiên khi đổi PIN."
+    },
+    {
+      "tag": "sec",
+      "title": "Ẩn đường dẫn máy chủ & khóa xóa hàng đợi từ LAN",
+      "detail": "Khách LAN không còn thấy đường dẫn tuyệt đối ổ đĩa/thư mục của máy chủ và không thể tạm dừng/hủy toàn bộ hàng đợi khi chưa mở khóa PIN."
+    },
+    {
+      "tag": "sec",
+      "title": "Siết chặt cập nhật tự động (Anti-Rollback & HTTPS)",
+      "detail": "Chặn hạ cấp xuống phiên bản cũ hơn, bắt buộc HTTPS khi tải bản vá từ Internet công cộng, khóa giao thức redirect và giới hạn dung lượng gói vá."
+    },
+    {
+      "tag": "sec",
+      "title": "Lọc SSRF cửa vào hàng đợi & chống tiêm header FFmpeg",
+      "detail": "Chặn sớm URL nội bộ/file:/// và cờ lệnh tại enqueue_batch, làm sạch CRLF/Host header trước khi truyền vào FFmpeg/FFprobe."
+    },
+    {
+      "tag": "sec",
+      "title": "Gia cố hạ tầng Docker/Nginx & bảo vệ link tải trên UI",
+      "detail": "Tách mạng nội bộ Postgres/Redis, bỏ mật khẩu mặc định yếu, thêm Rate Limiter trên toàn bộ route ghi /api/* và hàm sanitizeSafeDownloadHref trên giao diện."
     }
   ],
-  "patch_size_kb": 347,
-  "download_url": "PremiereGrab_Patch_v3.1.2.zip",
-  "patch_zip_sha256": "9a0006f1b89f8b07f43d425baa864dda86e6a70f8c05c7f762df9019d06497e5"
+  "patch_size_kb": 355,
+  "download_url": "PremiereGrab_Patch_v3.1.3.zip",
+  "patch_zip_sha256": "201934a546e9b9c7eb8cb73301ea5470f4296bcb0f4ed7aacfc01d39d495620f"
 }
