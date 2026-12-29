@@ -1,26 +1,26 @@
 {
-  "latest_version": "2.6.8",
-  "min_required_version": "2.6.8",
+  "latest_version": "3.1.1",
+  "min_required_version": "3.1.1",
   "force_update": true,
-  "release_notes": "• Vá 3 lỗi bảo mật nghiêm trọng (khóa phân quyền LAN local_fix/cookie, chặn đầu độc cập nhật qua GET + bắt buộc SHA-256 + chặn Zip-Slip/symlink, chặn SSRF & gỡ cờ --remote-allow-origins=*); • Sửa hủy tải YouTube/TikTok nhả khóa file tức thì, đồng bộ khóa 426 theo hàng đợi kèm nút 'Dừng tải & Cập nhật ngay', giữ phụ đề .srt ở Tải gốc, chuẩn hóa JSON 400 tiếng Việt; • Tối ưu Responsive laptop 1366×768 scale 125–150%, kéo thả nhiều file kèm thanh % tiến trình, bắt thêm link /share/v/ & /share/r/ Facebook, đồng bộ script Win/Mac.",
+  "release_notes": "• Sửa triệt để lỗi 413 Request Entity Too Large cho video phát biểu nặng 10–500+ GB (v3.1.1): Tải lên theo mảnh 32 MB trực tiếp vào ổ đĩa lưu thành phẩm (0 byte tốn ổ C, tự thử lại 4 lần khi rớt mạng, có nút Hủy gửi); • Kiểm tra dung lượng trống trước khi gửi mảnh 0, hỗ trợ thêm định dạng máy quay (.MXF, .MTS, .M2TS), nâng timeout đọc header lên 60s; • Vẫn giữ nguyên toàn bộ tối ưu hiệu năng v3.0.2 & hệ thống UI Component 4 tầng v3.1.0.",
   "changelog_items": [
     {
-      "tag": "sec",
-      "title": "Khóa chặt bảo mật LAN, chống SSRF & chống giả mạo gói cập nhật",
-      "detail": "Chặn máy khách LAN đọc đường dẫn tệp nội bộ trên máy chủ (local_fix) hoặc dùng Cookie của chủ máy; chặn đầu độc URL cập nhật qua GET; bắt buộc kiểm tra SHA-256 cho gói vá HTTP(S) và chặn Zip-Slip / symlink / IP nội bộ."
-    },
-    {
       "tag": "fix",
-      "title": "Hủy tải YouTube/TikTok nhả khóa file tức thì & đồng bộ Popup cập nhật khi đang tải",
-      "detail": "Kết nối cờ hủy trực tiếp vào luồng Turbo đa luồng để không giữ khóa file WinError 32 khi bấm Hủy; tự đồng bộ khóa 426 theo hàng đợi và thêm nút 'Dừng tải & Cập nhật ngay' trên thanh banner; giữ đầy đủ phụ đề .srt ở chế độ Tải gốc."
+      "title": "Gỡ bỏ hoàn toàn lỗi 413 cho video phát biểu nặng 10–500+ GB (v3.1.1)",
+      "detail": "Bỏ giới hạn cứng 4 GB của trình duyệt/Flask — hỗ trợ gửi video theo mảnh 32 MB trực tiếp vào ổ lưu thành phẩm (0 byte tốn ổ C), tự thử lại 4 lần nếu rớt mạng và có nút Hủy gửi."
     },
     {
       "tag": "perf",
-      "title": "Tối ưu hiển thị Responsive laptop nhỏ & nâng cấp kéo thả nhiều file ở tab Chuyển đổi",
-      "detail": "Sửa tràn thanh Topbar và khuất nút tải trong popup Playlist trên màn hình 1366×768 scale 125–150%; hỗ trợ kéo thả nhiều file cùng lúc kèm thanh tiến trình %; mở rộng bắt link share Facebook (/share/v/, /share/r/) và dọn sạch Chrome ẩn tạm."
+      "title": "Hỗ trợ định dạng máy quay phát sóng (.MXF, .MTS, .M2TS) & Timeout 60s",
+      "detail": "Nâng thời gian đọc thông số header ffprobe/ffmpeg lên 60s cho video hàng chục GB nằm trên ổ HDD/NAS ngoài."
+    },
+    {
+      "tag": "sec",
+      "title": "Kiểm tra dung lượng trống trước khi nhận mảnh & khóa trần 32 MB API thường",
+      "detail": "Chặn sớm nếu ổ đĩa không đủ chỗ trống cho tệp nặng, chống tràn bộ nhớ API JSON thường và báo lỗi hoàn toàn bằng tiếng Việt rõ ràng."
     }
   ],
-  "patch_size_kb": 298,
-  "download_url": "PremiereGrab_Patch_v2.6.8.zip",
-  "patch_zip_sha256": "048c62ce3b3250d0a771d62b45ec2189204c410a848ac3e5a3d3b2dd7ae0bbf1"
+  "patch_size_kb": 347,
+  "download_url": "PremiereGrab_Patch_v3.1.1.zip",
+  "patch_zip_sha256": "eee1b8d60f296b5e58929b0ed8347f165e5cd1241a6c5dd06d4cfd67dcc256f9"
 }
