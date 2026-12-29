@@ -1,26 +1,21 @@
 {
-  "latest_version": "3.1.1",
-  "min_required_version": "3.1.1",
+  "latest_version": "3.1.2",
+  "min_required_version": "3.1.2",
   "force_update": true,
-  "release_notes": "• Sửa triệt để lỗi 413 Request Entity Too Large cho video phát biểu nặng 10–500+ GB (v3.1.1): Tải lên theo mảnh 32 MB trực tiếp vào ổ đĩa lưu thành phẩm (0 byte tốn ổ C, tự thử lại 4 lần khi rớt mạng, có nút Hủy gửi); • Kiểm tra dung lượng trống trước khi gửi mảnh 0, hỗ trợ thêm định dạng máy quay (.MXF, .MTS, .M2TS), nâng timeout đọc header lên 60s; • Vẫn giữ nguyên toàn bộ tối ưu hiệu năng v3.0.2 & hệ thống UI Component 4 tầng v3.1.0.",
+  "release_notes": "• Bản vá nóng v3.1.2: Sửa lỗi 'Dữ liệu yêu cầu không đúng định dạng JSON hợp lệ' khi bấm Tải ngay hoặc Nhập bảng lịch quay (do mất header Content-Type khi gửi kèm Idempotency-Key), đồng thời sửa luôn lỗi lặp tên file _Premiere_Premiere khi chuyển đổi lại.",
   "changelog_items": [
     {
       "tag": "fix",
-      "title": "Gỡ bỏ hoàn toàn lỗi 413 cho video phát biểu nặng 10–500+ GB (v3.1.1)",
-      "detail": "Bỏ giới hạn cứng 4 GB của trình duyệt/Flask — hỗ trợ gửi video theo mảnh 32 MB trực tiếp vào ổ lưu thành phẩm (0 byte tốn ổ C), tự thử lại 4 lần nếu rớt mạng và có nút Hủy gửi."
+      "title": "Sửa lỗi 'Dữ liệu yêu cầu không đúng định dạng JSON' khi bấm Tải ngay (v3.1.2)",
+      "detail": "Khắc phục lỗi ghi đè mất header Content-Type trong apiJson() khi gửi kèm mã chống trùng Idempotency-Key ở nút Tải ngay và Nhập bảng lịch quay; phía máy chủ đọc JSON độc lập với header Content-Type."
     },
     {
-      "tag": "perf",
-      "title": "Hỗ trợ định dạng máy quay phát sóng (.MXF, .MTS, .M2TS) & Timeout 60s",
-      "detail": "Nâng thời gian đọc thông số header ffprobe/ffmpeg lên 60s cho video hàng chục GB nằm trên ổ HDD/NAS ngoài."
-    },
-    {
-      "tag": "sec",
-      "title": "Kiểm tra dung lượng trống trước khi nhận mảnh & khóa trần 32 MB API thường",
-      "detail": "Chặn sớm nếu ổ đĩa không đủ chỗ trống cho tệp nặng, chống tràn bộ nhớ API JSON thường và báo lỗi hoàn toàn bằng tiếng Việt rõ ràng."
+      "tag": "fix",
+      "title": "Không còn bị lặp tên file _Premiere_Premiere khi chuyển đổi lại",
+      "detail": "Tự động nhận diện hậu tố _Premiere có sẵn để xuất tên gọn đẹp (815_5208_Premiere.mp3 thay vì 815_5208_Premiere_Premiere.mp3)."
     }
   ],
   "patch_size_kb": 347,
-  "download_url": "PremiereGrab_Patch_v3.1.1.zip",
-  "patch_zip_sha256": "eee1b8d60f296b5e58929b0ed8347f165e5cd1241a6c5dd06d4cfd67dcc256f9"
+  "download_url": "PremiereGrab_Patch_v3.1.2.zip",
+  "patch_zip_sha256": "9a0006f1b89f8b07f43d425baa864dda86e6a70f8c05c7f762df9019d06497e5"
 }
